@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "Launch Tomcat",
+            "request": "launch",
+            "mainClass": "org.apache.catalina.startup.Bootstrap",
+            "args": ["start"],
+            "vmArgs": [
+                "-Dcatalina.home=C:/apache-tomcat/apache-tomcat-9.0.109",
+                "-Dcatalina.base=C:/apache-tomcat/apache-tomcat-9.0.109",
+                "-Djava.io.tmpdir=C:/apache-tomcat/apache-tomcat-9.0.109/temp"
+            ],
+            "classpath": [
+                "C:/apache-tomcat/apache-tomcat-9.0.109/bin/bootstrap.jar",
+                "C:/apache-tomcat/apache-tomcat-9.0.109/bin/tomcat-juli.jar"
+            ],
+            "console": "internalConsole"
+        }
+    ]
+}

@@ -1,0 +1,15 @@
+{
+    "java.compile.nullAnalysis.mode": "automatic",
+    "java.configuration.updateBuildConfiguration": "interactive",
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "webapp/WEB-INF/classes",
+    "java.project.referencedLibraries": [
+        "webapp/WEB-INF/lib/*.jar",
+        "C:/apache-tomcat/apache-tomcat-9.0.109/lib/servlet-api.jar"
+    ],
+    "files.associations": {
+        "*.jsp": "jsp"
+    },
+    "tomcat.port": "8080",
+    "tomcat.workspace": "${workspaceRoot}/webapp"
+}
